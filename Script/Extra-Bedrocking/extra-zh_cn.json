@@ -1,7 +1,8 @@
 {
     "bedrockreloaded.general_license": "执照",
-    "bedrockreloaded.general_text": "我不知道在哪里以及什么才是最好的方式去表达：感谢所有为这个模组包做出贡献或帮助我的人。\n\n所以谢谢你们，正在阅读这篇文章的人，这个模组包花了几个月甚至很多年才制作出来。如果没有这些人，这一切都不可能实现：",
     "bedrockreloaded.connect": "基岩服务器支持",
     "bedrockreloaded.connect.tooltip": "基岩版服务器支持目前处于测试阶段。部分功能可能无法正常运行。\n\n要使用此功能，您必须使用 Bedrock 账户登录。点击此按钮，然后选择“Account for Bedrock Edition”。",
-    "bedrockreloaded.realms": "Minecraft Realms 尚未获得官方支持。由于 Realms 不允许使用自定义模组，部分模组包功能将无法使用或可能无法正常运作。"
+    "bedrockreloaded.realms": "Minecraft Realms 尚未获得官方支持。由于 Realms 不允许使用自定义模组，部分模组包功能将无法使用或可能无法正常运作。",
+    "bedrockreloaded.general": "常规",
+    "bedrockreloaded.misc": "其他"
 }
