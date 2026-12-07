@@ -14,3 +14,7 @@ translation.test.invalid
 translation.test.invalid2
 translation.test.none
 translation.test.world
+selectWorld.gameMode.creative
+selectWorld.gameMode.survival
+gui.friends.empty_state.link
+advancements.story.root.title

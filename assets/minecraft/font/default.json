@@ -6,7 +6,7 @@
             "ascent": 11,
             "height": 14,
             "chars": [
-                "\ub001"
+                "\uE001"
             ]
         },
         {
@@ -15,7 +15,7 @@
             "ascent": 11,
             "height": 14,
             "chars": [
-                "\ub002"
+                "\uE002"
             ]
         },
         {
@@ -24,7 +24,7 @@
             "ascent": 9,
             "height": 9,
             "chars": [
-                "\ub003"
+                "\uE003"
             ]
         },
         {
@@ -33,7 +33,7 @@
             "ascent": 9,
             "height": 9,
             "chars": [
-                "\ub004"
+                "\uE004"
             ]
         },
         {
@@ -42,7 +42,7 @@
             "ascent": 9,
             "height": 9,
             "chars": [
-                "\ub005"
+                "\uE005"
             ]
         },
         {
@@ -50,7 +50,7 @@
             "file": "bedrockflavor:icons/resource.png",
             "ascent": 8,
             "chars": [
-                "\ub006"
+                "\uE006"
             ]
         },
         {
@@ -58,7 +58,7 @@
             "file": "bedrockflavor:icons/keyboard.png",
             "ascent": 8,
             "chars": [
-                "\ub007"
+                "\uE007"
             ]
         },
         {
@@ -66,7 +66,7 @@
             "file": "bedrockflavor:icons/account.png",
             "ascent": 8,
             "chars": [
-                "\ub008"
+                "\uE008"
             ]
         },
         {
@@ -74,7 +74,7 @@
             "file": "bedrockflavor:icons/video.png",
             "ascent": 8,
             "chars": [
-                "\ub009"
+                "\uE009"
             ]
         },
         {
@@ -82,7 +82,7 @@
             "file": "bedrockflavor:icons/audio.png",
             "ascent": 8,
             "chars": [
-                "\ub010"
+                "\uE010"
             ]
         },
         {
@@ -90,7 +90,7 @@
             "file": "bedrockflavor:icons/accessibility.png",
             "ascent": 8,
             "chars": [
-                "\ub011"
+                "\uE011"
             ]
         },
         {
@@ -98,7 +98,7 @@
             "file": "bedrockflavor:icons/language.png",
             "ascent": 8,
             "chars": [
-                "\ub012"
+                "\uE012"
             ]
         },
         {
@@ -107,7 +107,7 @@
             "ascent": 9,
             "height": 10,
             "chars": [
-                "\ub013"
+                "\uE013"
             ]
         },
         {
@@ -115,7 +115,7 @@
             "file": "bedrockflavor:icons/achievements.png",
             "ascent": 8,
             "chars": [
-                "\ub014"
+                "\uE014"
             ]
         },
         {
@@ -123,7 +123,7 @@
             "file": "bedrockflavor:icons/search.png",
             "ascent": 8,
             "chars": [
-                "\ub015"
+                "\uE015"
             ]
         },
         {
@@ -131,7 +131,7 @@
             "file": "bedrockflavor:icons/general.png",
             "ascent": 8,
             "chars": [
-                "\ub016"
+                "\uE016"
             ]
         },
         {
@@ -139,7 +139,7 @@
             "file": "bedrockflavor:icons/advanced.png",
             "ascent": 8,
             "chars": [
-                "\ub017"
+                "\uE017"
             ]
         },
         {
@@ -148,7 +148,7 @@
             "ascent": 9,
             "height": 10,
             "chars": [
-                "\ub018"
+                "\uE018"
             ]
         },
         {
@@ -156,7 +156,7 @@
             "file": "bedrockflavor:icons/reset.png",
             "ascent": 8,
             "chars": [
-                "\ub019"
+                "\uE019"
             ]
         },
         {
@@ -164,7 +164,7 @@
             "file": "bedrockflavor:icons/link.png",
             "ascent": 8,
             "chars": [
-                "\ub020"
+                "\uE020"
             ]
         },
         {
@@ -172,7 +172,7 @@
             "file": "bedrockflavor:icons/edit.png",
             "ascent": 8,
             "chars": [
-                "\ub021"
+                "\uE021"
             ]
         },
         {
@@ -180,7 +180,7 @@
             "file": "bedrockflavor:icons/chain.png",
             "ascent": 8,
             "chars": [
-                "\ub022"
+                "\uE022"
             ]
         },
         {
@@ -188,7 +188,7 @@
             "file": "bedrockflavor:icons/impulse.png",
             "ascent": 8,
             "chars": [
-                "\ub023"
+                "\uE023"
             ]
         },
         {
@@ -196,7 +196,7 @@
             "file": "bedrockflavor:icons/repeat.png",
             "ascent": 8,
             "chars": [
-                "\ub024"
+                "\uE024"
             ]
         },
         {
@@ -205,7 +205,7 @@
             "ascent": 9,
             "height": 10,
             "chars": [
-                "\ub025"
+                "\uE025"
             ]
         },
         {
@@ -213,7 +213,7 @@
             "file": "bedrockflavor:icons/plus.png",
             "ascent": 8,
             "chars": [
-                "\ub026"
+                "\uE026"
             ]
         },
         {
@@ -221,7 +221,7 @@
             "file": "bedrockflavor:icons/delete.png",
             "ascent": 8,
             "chars": [
-                "\ub027"
+                "\uE027"
             ]
         },
         {
@@ -229,7 +229,7 @@
             "file": "bedrockflavor:icons/white_reset.png",
             "ascent": 8,
             "chars": [
-                "\ub028"
+                "\uE028"
             ]
         },
         {
@@ -237,7 +237,7 @@
             "file": "bedrockflavor:icons/save.png",
             "ascent": 8,
             "chars": [
-                "\ub029"
+                "\uE029"
             ]
         },
         {
@@ -245,7 +245,7 @@
             "file": "bedrockflavor:icons/online.png",
             "ascent": 8,
             "chars": [
-                "\ub030"
+                "\uE030"
             ]
         },
         {
@@ -253,7 +253,7 @@
             "file": "bedrockflavor:icons/controller.png",
             "ascent": 8,
             "chars": [
-                "\ub031"
+                "\uE031"
             ]
         },
         {
@@ -261,7 +261,7 @@
             "file": "bedrockflavor:icons/touch.png",
             "ascent": 8,
             "chars": [
-                "\ub032"
+                "\uE032"
             ]
         },
         {
@@ -269,7 +269,439 @@
             "file": "bedrockflavor:icons/how_to.png",
             "ascent": 8,
             "chars": [
-                "\ub033"
+                "\uE033"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/careful_restoration.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE034"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/planting_the_past.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE035"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/smithing_with_style.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE036"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/monster_hunter.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE037"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/getting_an_upgrade.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE038"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/adventuring_time.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE039"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/acquire_hardware.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE040"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/diamonds.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE041"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/sticky_situation.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE042"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/local_brewery.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE043"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/zombie_doctor.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE044"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/birthday_song.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE045"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/with_our_powers_combined.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE046"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/the_end_.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE047"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/you_need_a_mint.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE048"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/bullseye.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE049"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/sniper_duel.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE050"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/it_spreads.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE051"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/sneak_100.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE052"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/return_to_sender.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE053"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/feels_like_home.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE054"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/into_fire.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE055"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/time_to_mine.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE056"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/caves_and_cliffs.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE057"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/bee_our_guest.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE058"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/whatever_floats_your_goat.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE059"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/body_guard.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE060"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/ive_got_a_bad_feeling_about_this.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE061"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/star_trader.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE062"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/cheating_death.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE063"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/i_am_a_marine_biologist.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE064"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/cover_me_in_debris.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE065"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/uh_oh.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE066"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/into_the_nether.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE067"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/oooh_shiny.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE068"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/hot_tourist_destination.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE069"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/the_beaconator.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE070"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/the_beginning_.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE071"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/crafters_crafting_crafters.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE072"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/mob_kabob.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE073"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/the_end_again.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE074"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/great_view_from_up_here.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE075"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/revaulting.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE076"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/who_needs_rockets.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE077"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/overoverkill.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE078"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/heart_transplanter.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE079"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/stay_hydrated.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE080"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/achievements/the_end.png",
+            "ascent": 30,
+            "height": 47,
+            "chars": [
+                "\uE081"
             ]
         }
     ]

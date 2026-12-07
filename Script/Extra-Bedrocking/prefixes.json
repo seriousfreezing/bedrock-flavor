@@ -1,10 +1,9 @@
 {
-    "bedrockreloaded.general_license": "\ub020 Modpack ",
-    "bedrockreloaded.howtoplay": "\ub020 ",
-    "bedrockreloaded.open": "\ub020 ",
+    "bedrockreloaded.general_license": "\uE020 Modpack ",
+    "bedrockreloaded.howtoplay": "\uE020 ",
+    "bedrockreloaded.open": "\uE020 ",
     "bedrockreloaded.social": "\uc001 ",
     "bedrockreloaded.multiplayer": "§f\uc002§r ",
-    "mco.selectServer.freeTrial": "§f",
     "credits_and_attribution.button.credits": "Minecraft ",
-    "credits_and_attribution.button.licenses": "\ub020 Minecraft "
+    "credits_and_attribution.button.licenses": "\uE020 Minecraft "
 }

@@ -1,8 +1,8 @@
 {
-    "settings.chunksfadein.yes": "§f\ub001§r",
-    "settings.chunksfadein.no": "§f\ub002§r",
-    "settings.chunksfadein.on": "§f\ub001§r",
-    "settings.chunksfadein.off": "§f\ub002§r",
+    "settings.chunksfadein.yes": "§f\uE001§r",
+    "settings.chunksfadein.no": "§f\uE002§r",
+    "settings.chunksfadein.on": "§f\uE001§r",
+    "settings.chunksfadein.off": "§f\uE002§r",
     "settings.chunksfadein.title": "Configurações",
     "settings.chunksfadein.mod_enabled": "Ativar Chunks Fade In",
     "settings.chunksfadein.fade_enabled": "Esmaecer",
