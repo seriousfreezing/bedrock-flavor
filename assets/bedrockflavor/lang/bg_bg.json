@@ -2171,7 +2171,6 @@
     "options.notifications.display_time.tooltip": "Изберете колко дълго се виждат съобщения като импортиране на света",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "СЪРВЪРИ",
     "options.particles.decreased": "Намален брой",
     "options.reducedDebugInfo": "Минимална информация за отстраняване на грешки",
     "options.renderDistance": "Разстояние на рендиране",

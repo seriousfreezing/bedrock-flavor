@@ -944,7 +944,6 @@
     "options.notifications.display_time.tooltip": "Choose how long messages like world import are visible",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVERS",
     "options.sensitivity.max": "200%",
     "options.sensitivity.min": "0%",
     "options.worldOptions.game_mode": "Default game mode",

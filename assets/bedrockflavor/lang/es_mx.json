@@ -1693,7 +1693,6 @@
     "options.notifications.display_time.tooltip": "Elige durante cuánto tiempo se muestran los mensajes, como la importación de mundos",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVIDORES",
     "options.particles.all": "Todos",
     "options.reducedDebugInfo": "Información de depuración reducida",
     "options.renderDistance": "Distancia de renderizado",

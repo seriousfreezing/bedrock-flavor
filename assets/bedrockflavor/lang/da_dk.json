@@ -1387,7 +1387,6 @@
     "options.notifications.display_time.tooltip": "Vælg, hvor længe meddelelser som verdensimport skal være synlige",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVERE",
     "options.particles.decreased": "Reduceret",
     "options.reducedDebugInfo": "Reducerede fejlfindingsoplysninger",
     "options.renderDistance": "Gengivelsesafstand",

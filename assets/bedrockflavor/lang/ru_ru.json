@@ -2191,7 +2191,6 @@
     "options.notifications.display_time.tooltip": "Укажите, как долго должны отображаться сообщения, такие как сообщения об импорте мира.",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "СЕРВЕРЫ",
     "options.particles.decreased": "Мало",
     "options.reducedDebugInfo": "Сокращенная отладочная информация",
     "options.renderDistance": "Дальность прорисовки",

@@ -2662,7 +2662,6 @@
     "options.notifications.display_time.tooltip": "Vyberte, ako dlho budú správy, napríklad import sveta, viditeľné",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVERY",
     "options.particles": "Častice",
     "options.particles.decreased": "Zmenšené",
     "options.reducedDebugInfo": "Obmedzené informácie o ladení",

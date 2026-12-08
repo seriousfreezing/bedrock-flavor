@@ -2466,7 +2466,6 @@
     "options.notifications.display_time.tooltip": "Виберіть, як довго відображатимуться повідомлення, як-от повідомлення про імпорт світу",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "СЕРВЕРИ",
     "options.particles.decreased": "Менше",
     "options.reducedDebugInfo": "Стислі відомості для налагодження",
     "options.renderDistance": "Відстань відтворення",

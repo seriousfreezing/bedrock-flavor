@@ -2367,7 +2367,6 @@
     "options.notifications.display_time.tooltip": "Valitse, kuinka kauan viestit, kuten maailman tuonti pysyvät näkyvissä",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "PALVELIMET",
     "options.particles": "Hiukkaset",
     "options.particles.decreased": "Vähemmän",
     "options.particles.minimal": "Mahdollisimman vähän",

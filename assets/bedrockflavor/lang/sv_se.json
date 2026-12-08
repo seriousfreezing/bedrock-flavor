@@ -1246,7 +1246,6 @@
     "options.notifications.display_time.tooltip": "Välj hur länge meddelanden som världsimport ska vara synliga",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVRAR",
     "options.reducedDebugInfo": "Reducerad debug-information",
     "options.renderDistance": "Renderingsavstånd",
     "options.sensitivity.max": "200%",

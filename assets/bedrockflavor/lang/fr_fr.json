@@ -1281,7 +1281,6 @@
     "options.notifications.display_time.tooltip": "Choisir la durée pendant laquelle les messages tels que l'importation du monde sont visibles",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVEURS",
     "options.reducedDebugInfo": "Infos de débogage réduites",
     "options.renderDistance": "Distance de rendu",
     "options.sensitivity.max": "200%",

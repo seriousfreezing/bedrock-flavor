@@ -1239,7 +1239,6 @@
     "options.notifications.display_time.tooltip": "Megadhatod, hogy a világimportálásról szóló és hasonló üzenetek mennyi ideig jelenjenek meg",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "KISZOLGÁLÓK",
     "options.particles.all": "Összes",
     "options.reducedDebugInfo": "Kevesebb hibakeresési információ",
     "options.renderDistance": "Megjelenítési távolság",

@@ -298,7 +298,6 @@ realmsPlus.popup.top_button_text,skinshuffle.welcome.more_info
 csbCreateScreen.goBack,dataPack.validation.back
 networkWorld.add_server,selectServer.add
 networkWorld.description,gui.abuseReport.reason.description
-networkWorld.servers_label,options.online.servers.header
 networkWorld.friends_label,gui.friends.tab_friends
 networkWorld.join,gui.friends.join
 networkWorld.joinByCode,mco.selectServer.joinCode.select
@@ -449,7 +448,6 @@ disconnect.lost,disconnect.lost
 disconnect.quitting,multiplayer.status.quitting
 disconnect.spam,disconnect.spam
 disconnect.timeout,disconnect.timeout
-edu.play_screen.servers,options.online.servers.header
 edu.play_screen.import,bedrockskins.button.import
 edu.play_screen.new,key.keyboard.new
 edu.worlds_screen.new_world,selectWorld.newWorld
@@ -461,7 +459,6 @@ edu.worlds_screen.copy,key.keyboard.copy
 edu.worlds_screen.delete,key.keyboard.delete
 edu.templates.delete,key.keyboard.delete
 edu.templates.delete_confirm,key.keyboard.delete
-edu.servers_screen.title,options.online.servers.header
 edu.servers_screen.add_server,selectServer.add
 edu.servers_screen.play,mco.brokenworld.play
 edu.servers_screen.back,gui.back
@@ -723,6 +720,7 @@ gui.yes,gui.yes
 hostOption.time.day,mco.configure.world.subscription.day
 hostOption.weather,soundCategory.weather
 hostOption.weather.clear,key.keyboard.clear
+howtoplay.category.gettingStarted,advancements.story.root.title
 howtoplay.category.realms,options.online.realms.header
 howtoplay.adventureMode,gameMode.adventure
 howtoplay.anvil,block.minecraft.anvil
@@ -2177,7 +2175,6 @@ menu.shareToLan,options.multiplayer.title
 menu.singleplayer,title.singleplayer
 menu.start,test_block.mode.start
 menu.realms,menu.online
-menu.servers,options.online.servers.header
 mount.onboard,mount.onboard
 multiplayer.player.joined,multiplayer.player.joined
 multiplayer.player.joined.renamed,multiplayer.player.joined.renamed
@@ -2850,7 +2847,6 @@ selectWorld.tab.worlds,mco.configure.worlds.title
 selectWorld.tab.realms,options.online.realms.header
 selectWorld.tab.friends,gui.friends.open
 selectWorld.tab.classmates,gui.friends.tab_friends
-selectWorld.tab.thirdParty,options.online.servers.header
 selectWorld.world,selectWorld.world
 selectTemplate.generateRandom,selectWorld.create
 selectTemplate.world,selectWorld.newWorld
@@ -3989,7 +3985,6 @@ translation.test.world,pack.source.world
 writeThrottling.osDialog.confirm,gui.proceed
 trial.tabbed_upsell.achievements.title,gui.advancements
 trial.tabbed_upsell.multiplayer.title,key.categories.multiplayer
-trial.tabbed_upsell.server.title,options.online.servers.header
 xbox.signin.error.pocket.line2,selectWorld.gameMode.spectator.line2
 xbox.failedsignin.moreInfo,skinshuffle.welcome.more_info
 xbox.profile.mute,key.keyboard.mute
@@ -4048,6 +4043,7 @@ dr.categories.body,label.cosmetica.filter.body
 dr.categories.arms,label.cosmetica.filter.arm
 dr.categories.legs,label.cosmetica.filter.leg
 dr.categories.capes,label.cosmetica.filter.cloaks
+dr.character_creator_getting_started_title,advancements.story.root.title
 dr.marketplace.get_more_skins,bedrockskins.gui.download
 onlinePlay.doNotShowAgain,multiplayerWarning.check
 onlinePlay.proceed,gui.proceed

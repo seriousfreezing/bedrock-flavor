@@ -1789,7 +1789,6 @@
     "options.notifications.display_time.tooltip": "Scegli per quanto tempo sono visibili messaggi come le importazioni di mondi.",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVER",
     "options.reducedDebugInfo": "Dati tecnici ridotti",
     "options.renderDistance": "Distanza di rendering",
     "options.sensitivity.max": "200%",

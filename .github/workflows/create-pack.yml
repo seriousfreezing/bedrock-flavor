@@ -34,8 +34,8 @@ jobs:
             *) FINAL_BUILD_TYPE="experimental" ;;
           esac
 
-          ZIP_NAME="Bedrock Flavor.zip"
-          ARTIFACT_NAME="${ZIP_NAME%.zip}-${FINAL_BUILD_TYPE}"
+          ZIP_NAME="bedrock-flavor.zip"
+          ARTIFACT_NAME="${ZIP_NAME%.zip}-{PROJECT_VERSION}-${FINAL_BUILD_TYPE}"
           RELEASE_NAME="${PROJECT_VERSION}"
           SHORT_SHA="${GITHUB_SHA:0:7}"
           RELEASE_DESC="Release made from the commit: ${SHORT_SHA}"

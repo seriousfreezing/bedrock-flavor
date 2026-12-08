@@ -2281,7 +2281,6 @@
     "options.notifications.display_time.tooltip": "Określ, jak długo mają być widoczne wiadomości, takie jak importowanie świata",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERWERY",
     "options.particles.decreased": "Zmniejszone",
     "options.particles.minimal": "Min.",
     "options.reducedDebugInfo": "Uproszczone debugowanie",

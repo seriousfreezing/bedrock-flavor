@@ -2565,7 +2565,6 @@
     "options.notifications.display_time.tooltip": "Vyberte, jak dlouho se budou zobrazovat dlouhé zprávy jako třeba import světa",
     "options.off": "§f\uE002§r",
     "options.on": "§f\uE001§r",
-    "options.online.servers.header": "SERVERY",
     "options.particles.decreased": "Snížené",
     "options.particles.minimal": "Minimální",
     "options.reducedDebugInfo": "Zkrácené informace ladění",

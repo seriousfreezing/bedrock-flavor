@@ -17,4 +17,4 @@ translation.test.world
 selectWorld.gameMode.creative
 selectWorld.gameMode.survival
 gui.friends.empty_state.link
-advancements.story.root.title
+options.online.servers.header
