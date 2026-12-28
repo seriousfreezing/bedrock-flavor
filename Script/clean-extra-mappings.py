@@ -18,7 +18,9 @@ def read_mappings(file_name):
         return set(file.readlines())
 
 def remove_duplicate_generic_mappings():
-    mappings = read_mappings(mappings_file)
+    if not extra_mappings_file.exists():
+        return
+    mappings = read_mappings(mappings_file) if mappings_file.exists() else set()
     with open(extra_mappings_file, 'r', encoding='utf-8') as file:
         lines = file.readlines()
 

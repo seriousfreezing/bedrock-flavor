@@ -7,6 +7,5 @@ desktop.ini
 .DS_Store
 __pycache__
 
-/Script/Input
-/Script/Output-BedrockFlavor
-/Script/Output-Bedrocking
+Script/Input
+Script/Output-*

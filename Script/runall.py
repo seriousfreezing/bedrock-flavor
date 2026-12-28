@@ -2,7 +2,7 @@ import argparse
 import subprocess
 import sys
 from pathlib import Path
-from pack_paths import PACK_DIRECTORY_NAMES
+from pack_paths import GENERIC_PACK, PACKS, PACK_WARNINGS
 
 scriptDir = Path(__file__).resolve().parent
 
@@ -36,14 +36,25 @@ parser.add_argument(
 parser.add_argument(
     "--pack",
     type=str.lower,
-    choices=("all", *PACK_DIRECTORY_NAMES),
+    choices=("all", "mods", *PACKS),
     default="all",
-    help="Select one profile, or build both (default: all).",
+    help="Select one profile (any Extra-<Name> folder or mod in Extra-Mods/), 'mods' for all mods, or build everything (default: all).",
 )
 args = parser.parse_args()
 if args.downloader is not None:
     useDownloader = args.downloader == "true"
-packs = list(PACK_DIRECTORY_NAMES) if args.pack == "all" else [args.pack]
+for warning in PACK_WARNINGS:
+    print("Warning: " + warning)
+print("Profiles found: " + (", ".join(PACKS) or "none"))
+
+if args.pack == "all":
+    packs = list(PACKS)
+elif args.pack == "mods":
+    packs = [name for name, info in PACKS.items() if info.is_mod]
+    if not packs:
+        raise SystemExit("No mod found: create Extra-Mods/<modid>/source-en_us.json first.")
+else:
+    packs = [args.pack]
 
 if useDownloader:
     print("Executing the downloader script...")
@@ -60,7 +71,7 @@ for pack in packs:
     print("Mapper script completed.")
 
     if extraSteps:
-        if pack == "bedrockflavor":
+        if pack == GENERIC_PACK:
             print("\nNow executing the spawn egg adding script...")
             subprocess.call(
                 [sys.executable, str(scriptDir / "spawn-egg-adder.py"), "--pack", pack]
