@@ -9,7 +9,7 @@ GENERIC_PACK = "bedrockflavor"
 
 EXTRA_PREFIX = "Extra-"
 MODS_EXTRA_FOLDER = "Extra-Mods"      # one sub-folder per mod: Extra-Mods/<modid>/
-MODS_OUTPUT_FOLDER = "Output-Mods"    # output mirrors the pack: Output-Mods/<modid>/lang/
+MODS_OUTPUT_FOLDER = "Output-Mods"    # output mirrors the pack: Output-Mods/<modid>/
 
 PackInfo = namedtuple("PackInfo", "extra output is_mod")
 
@@ -19,7 +19,7 @@ def discover_packs(script_dir):
 
     * Every Extra-<Name>/ folder with a source-en_us.json is a profile (output: Output-<Name>/).
     * Every Extra-Mods/<ModName>/ folder with a source-en_us.json is a mod profile
-      (output: Output-Mods/<modname>/lang/).
+      (output: Output-Mods/<modname>/).
     Folders starting with "_" or "." are ignored.
 
     Returns ({lowercase name: PackInfo}, [warnings]).
@@ -56,7 +56,7 @@ def discover_packs(script_dir):
                 continue
             packs[key] = PackInfo(
                 f"{MODS_EXTRA_FOLDER}/{folder.name}",
-                f"{MODS_OUTPUT_FOLDER}/{folder.name.lower()}/lang",
+                f"{MODS_OUTPUT_FOLDER}/{folder.name.lower()}",
                 True,
             )
 
