@@ -182,7 +182,7 @@
     "options.hideLightningFlashes.tooltip": "Prevents environmental effects in the End from making the sky flash",
     "options.damageTiltStrength.tooltip": "The amount of camera shake caused by being hurt",
     "gui.socialInteractions.search_hint": "Search for people",
-    "mco.selectServer.popup": "§lYour Own Server, Always Online§r\n\nRun your own Minecraft server! You set the rules: who can join and how to play. Members play for free, even when you're offline. Easy to set up, manage, and access from any device.",
+    "mco.selectServer.popup": "§r§l§5YOUR OWN SERVER, ALWAYS ONLINE§r\n\nRun your own Minecraft server! You set the rules: who can join and how to play. Members play for free, even when you're offline. Easy to set up, manage, and access from any device.",
     "mco.selectServer.noRealms": "This is where your invites will show up when someone invites you to a Realm.",
     "mco.invites.nopending": "No new invites",
     "mco.invites.title": "Invites",
