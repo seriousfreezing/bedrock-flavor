@@ -1,0 +1,12 @@
+edu.worlds_screen.settings,lysten.config.title
+key.categories.misc,lysten.config.category.misc
+menu.accessibility.tab.ui.title,lysten.config.category.uichanges
+menu.game.tab.experiments.graphics.title,lysten.config.category.visuals
+menu.general.tab.miscellaneous.title,lysten.config.category.misc
+menu.settings,lysten.config.title
+menu.settings.caps,lysten.config.title
+options.category.graphics,lysten.config.category.visuals
+options.renderingProfile,lysten.config.category.visuals
+options.group.graphics,lysten.config.category.visuals
+storageManager.miscellaneous,lysten.config.category.misc
+store.search.filter.graphics,lysten.config.category.visuals

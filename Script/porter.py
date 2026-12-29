@@ -4,7 +4,7 @@ import difflib
 import json
 import re
 from pathlib import Path
-from pack_paths import add_pack_argument, get_pack_paths
+from pack_paths import GENERIC_PACK, PACKS, add_pack_argument, get_pack_paths
 
 scriptDir = Path(__file__).resolve().parent
 inputPath = scriptDir / "Input"
@@ -14,7 +14,17 @@ parser.add_argument("je_langs", nargs="?")
 parser.add_argument("be_langs", nargs="?")
 args = parser.parse_args()
 extraPath, outputPath = get_pack_paths(scriptDir, args.pack)
-outputPath.mkdir(exist_ok=True)
+outputPath.mkdir(parents=True, exist_ok=True)
+
+# Only the generic profile (BedrockFlavor) also maps the Java Edition strings;
+# every other profile (Bedrocking, mods...) only uses its own source strings.
+sourceOnly = args.pack != GENERIC_PACK
+
+if PACKS[args.pack].is_mod and not re.fullmatch(r"[a-z0-9_.-]+", extraPath.name.lower()):
+    print(
+        "Warning: '" + extraPath.name + "' is not a valid namespace. "
+        "Name the folder after the mod id (lowercase letters, digits, _ - .), e.g. Extra-Mods/lysten/."
+    )
 
 jeLangs = [ 
     "bg_bg", "cs_cz", "da_dk", "de_de", "el_gr", "en_gb", "en_au",
@@ -63,6 +73,10 @@ def parse_json(path):
         return json.load(file)
 
 
+def parse_json_optional(path):
+    return parse_json(path) if path.exists() else {}
+
+
 def parse_unicode_escapes(paths):
     escapes = {}
     for path in paths:
@@ -102,11 +116,11 @@ if excludePath.exists():
     with open(excludePath, "r", encoding="utf-8") as file:
         excludedKeys = {line.strip() for line in file if line.strip()}
 
-overrides = parse_json(extraPath / "overrides.json")
-prefixes = parse_json(extraPath / "prefixes.json")
-suffixes = parse_json(extraPath / "suffixes.json") if (extraPath / "suffixes.json").exists() else {}
+overrides = parse_json_optional(extraPath / "overrides.json")
+prefixes = parse_json_optional(extraPath / "prefixes.json")
+suffixes = parse_json_optional(extraPath / "suffixes.json")
 sourceEnglish = parse_json(extraPath / "source-en_us.json")
-if args.pack == "bedrocking":
+if sourceOnly:
     mapDict = {
         bedrockKey: sourceKey
         for bedrockKey, sourceKey in mapDict.items()
@@ -123,7 +137,7 @@ for beKey, value in sourceBedrockEnglish.items():
 # Output key order: Bedrocking follows source-en_us.json;
 # BedrockFlavor follows the Java Edition en_us.json first, then the extra keys from source-en_us.json.
 referenceKeys = list(sourceEnglish)
-if args.pack != "bedrocking" and (inputPath / "en_us.json").exists():
+if not sourceOnly and (inputPath / "en_us.json").exists():
     referenceKeys = referenceKeys + list(parse_json(inputPath / "en_us.json"))
 referenceOrder = {}
 for referenceKey in referenceKeys:
@@ -142,7 +156,7 @@ for jeLang, beLang in languagePairs:
     for beKey, jeKey in mapDict.items():
         if jeKey in excludedKeys:
             continue
-        targetExists = jeKey in sourceEnglish if args.pack == "bedrocking" else jeKey in jeDict
+        targetExists = jeKey in sourceEnglish if sourceOnly else jeKey in jeDict
         if beKey in beDict and targetExists:
             outputDict[jeKey] = beDict[beKey]
 
@@ -198,6 +212,10 @@ for jeLang, beLang in languagePairs:
     outputDict = dict(
         sorted(outputDict.items(), key=lambda item: referenceOrder.get(item[0], len(referenceOrder)))
     )
+
+    if not outputDict:
+        print("Skipped " + beLang + ".lang (no strings for this language)")
+        continue
 
     outputFile = outputPath / (jeLang + ".json")
     with open(outputFile, "w", encoding="utf-8") as file:

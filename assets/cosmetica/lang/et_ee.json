@@ -1,0 +1,19 @@
+{
+    "button.cosmetica.home": "Riietusruum",
+    "screens.cosmetica.settings": "Seaded",
+    "label.cosmetica.filter.cloaks": "Keebid",
+    "label.cosmetica.filter.elytras": "Kattetiivad",
+    "label.cosmetica.filter.head": "Peakatted",
+    "label.cosmetica.filter.body": "Ülakeha",
+    "label.cosmetica.filter.arm": "Käed",
+    "label.cosmetica.filter.leg": "Jalad",
+    "screens.cosmetica.create_new_outfit": "Loo tegelaskuju",
+    "screens.cosmetica.outfit_settings": "Tegelaskuju looja",
+    "button.cosmetica.renameOutfit.disabled": "Muuda tegelaskuju",
+    "tooltip.cosmetica.icons.cape_cloak": "Keep",
+    "button.cosmetica.toggleCloak": "Keep",
+    "button.cosmetica.equip.isCloak": "Keep: %s",
+    "key.cosmetica.snipe": "Välimuse eelvaade",
+    "screens.cosmetica.snipe": "Välimuse eelvaade",
+    "button.cosmetica.changeOutfit": "Muuda tegelaskuju"
+}

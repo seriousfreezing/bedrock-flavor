@@ -1,6 +1,6 @@
 {
-    "lysten.config.title": "Configurações",
+    "lysten.config.title": "Opções",
     "lysten.config.category.visuals": "Gráficos",
-    "lysten.config.category.uichanges": "Disposição",
-    "lysten.config.category.misc": "Misc."
+    "lysten.config.category.uichanges": "Interface do Usuário",
+    "lysten.config.category.misc": "Outros"
 }

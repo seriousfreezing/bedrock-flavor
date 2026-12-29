@@ -2,7 +2,7 @@ import argparse
 import difflib
 import json
 from pathlib import Path
-from pack_paths import add_pack_argument, get_pack_paths
+from pack_paths import GENERIC_PACK, add_pack_argument, get_pack_paths
 
 # Whether to include strings from the main Java Edition language file
 includeJe = True
@@ -73,7 +73,7 @@ def count_percent(index, total):
 
 # Importing files
 
-if includeJe and args.pack == "bedrockflavor":
+if includeJe and args.pack == GENERIC_PACK:
     print("Opening Java Edition strings...")
     parse_json(jePath, jeDict)
 
@@ -83,7 +83,7 @@ parse_json(extraJePath, jeDict)
 print("Opening Bedrock Edition strings..")
 parse_lang(bePath, beDict)
 
-if excludeKnownJe:
+if excludeKnownJe and excludeJePath.exists():
     print("Opening excluded keys...")
     parse_exclude(excludeJePath, excludedKeys)
 

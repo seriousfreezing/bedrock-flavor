@@ -1,0 +1,7 @@
+{
+    "setting.cosmetica.visibilityOverrides.true.description": "§r",
+    "setting.cosmetica.visibilityOverrides.false.description": "§r",
+    "screens.cosmetica.outfit_select_anvil.description": "§r",
+    "button.cosmetica.equip.isCloak": ": %s",
+    "button.configureCosmetic.hide_with_cloak": ": %s"
+}

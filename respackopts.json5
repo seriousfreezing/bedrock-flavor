@@ -1,5 +1,5 @@
 {
-    "id": "bedrock-flavor",
+    "id": "bedrockflavor",
     "version": 13,
     "capabilities": ["FileFilter"],
     "conf": {"sky": true}
