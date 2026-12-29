@@ -80,7 +80,7 @@ tile.snow_bricks.name,block.minecraft.snow_bricks
 tile.snow_brick_slab.name,block.minecraft.snow_brick_slab
 tile.snow_brick_stairs.name,block.minecraft.snow_brick_stairs
 tile.snow_brick_wall.name,block.minecraft.snow_brick_wall
-authentication.trialMessageTitle,mco.selectServer.freeTrial
+authentication.trialMessageTitle,mco.pdp.tryForFree
 authentication.edu.leaveGame.help,key.keyboard.help
 authentication.store.confirm.button,gui.friends.confirm_title
 authentication.toast.refreshFailed.title,options.skinCustomisation.title
@@ -2605,7 +2605,7 @@ potion.windCharged.splash.name,item.minecraft.splash_potion.effect.wind_charged
 potion.windCharged,effect.minecraft.wind_charged
 potion.wither,entity.minecraft.wither
 profileScreen.header,bedrockskins.button.change_skin.tooltip
-persona.csb.see.hasTrial,mco.pdp.tryForFree
+persona.csb.see.hasTrial,mco.selectServer.freeTrial
 persona.medium.title,value.shadowMapResolution.512
 progressScreen.saving,menu.savingLevel
 progressScreen.message.letsGoCreative,mco.create.world
@@ -2977,7 +2977,7 @@ store.itemDetail.back,selectWorld.experimental.details
 store.realmsPlus.purchase.warningDialog.button.back,dataPack.validation.back
 store.csb.purchase.warningDialog.button.back,dataPack.validation.back
 store.csb.upsell.learnMore,mco.snapshotRealmsPopup.urlText
-store.csb.upsell.tryFree,mco.pdp.tryForFree
+store.csb.upsell.tryFree,mco.selectServer.freeTrial
 store.csb.purchaseErrorDialog.back,better_screenshots.gallery.back
 store.csb.purchase.amazonDeviceWarning.button.back,dataPack.validation.back
 store.csb.banner.learnMore,mco.snapshotRealmsPopup.urlText
@@ -2995,7 +2995,7 @@ store.popup.download.back,dataPack.validation.back
 store.popup.update.button2,mco.create.world.skip
 store.popup.update.back,dataPack.validation.back
 store.content.download,mco.brokenworld.download
-store.content.tryFree,mco.pdp.tryForFree
+store.content.tryFree,mco.selectServer.freeTrial
 store.addon.choseNewWorld,key.keyboard.new
 store.addon.continue,gui.continue
 store.addon.update.local.buttonContinue,gui.continue
@@ -3017,7 +3017,7 @@ store.search.filter.graphics,sodium.options.pages.quality
 store.search.filter.offer_type.bundles,dataPack.bundle.name
 store.search.filter.worldTemplates,mco.configure.worlds.title
 store.search.filter.audio,options.sounds
-store.inCsb.hasTrial,mco.pdp.tryForFree
+store.inCsb.hasTrial,mco.selectServer.freeTrial
 stream.unavailable.not_supported.mac.okay,mco.compatibility.upgrade
 terms_and_conditions.goBack,dataPack.validation.back
 tile.acaciaFence.name,block.minecraft.acacia_fence

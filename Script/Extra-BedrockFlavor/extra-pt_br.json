@@ -545,7 +545,7 @@
     "key.debug.profiling": "Iniciar / Parar análise de desempenho",
     "options.hideLightningFlashes.tooltip": "Evita que os efeitos ambientais no End façam o céu piscar",
     "gui.socialInteractions.search_hint": "Buscar por pessoas",
-    "mco.selectServer.popup": "§lSeu Próprio Servidor, Sempre Online§r\n\nTenha seu próprio servidor Minecraft! Defina as regras: quem entra e como jogar. Membros jogam de graça, mesmo estando offline. Fácil de configurar, gerenciar e acessar de qualquer dispositivo.",
+    "mco.selectServer.popup": "§r§l§5SEU PRÓPRIO SERVIDOR, SEMPRE ONLINE§r\n\nTenha seu próprio servidor Minecraft! Defina as regras: quem entra e como jogar. Membros jogam de graça, mesmo estando offline. Fácil de configurar, gerenciar e acessar de qualquer dispositivo.",
     "mco.selectServer.noRealms": "É aqui que seus convites aparecerão quando alguém convidar você para um Reino.",
     "mco.invites.nopending": "Sem novos convites",
     "mco.invites.title": "Convites",
@@ -651,5 +651,6 @@
     "mco.pdp.minigames.title": "Membros jogam de graça",
     "mco.pdp.minigames.description": "As pessoas que você convida tornam-se membros do Realm. Elas não precisam pagar para entrar e jogar no Realm; elas só precisam de uma cópia do Minecraft: Java Edition.",
     "mco.pdp.private.title": "Fácil e seguro",
-    "mco.pdp.private.backups": "Não há necessidade de conhecimento técnico. Backups gratuitos e sem complicações. Não é permitido compartilhar informações pessoais."
+    "mco.pdp.private.backups": "Não há necessidade de conhecimento técnico. Backups gratuitos e sem complicações. Não é permitido compartilhar informações pessoais.",
+    "mco.pdp.trial.title": "§r§l§5SEU PRÓPRIO SERVIDOR, SEMPRE ONLINE§r"
 }
