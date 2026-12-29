@@ -1,0 +1,15 @@
+{
+  "text_warn": "#ffffffff",
+  "button_primary": "#ffc42bff",
+  "button_secondary": "#c6c6c6ff",
+  "button_primary_disabled": "#757575ff",
+  "button_secondary_disabled": "#757575ff",
+  "checkbox": "#ffffffff",
+  "expandable": "#000000cc",
+  "background": "#00000099",
+  "ad_background": "#262423ff",
+  "fullscreen_background": "#00000099",
+  "dropdown": "#494949ff",
+  "dropdown_selected": "#007305ff",
+  "dropdown_border": "#ffffffff"
+}
