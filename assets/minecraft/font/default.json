@@ -703,6 +703,30 @@
             "chars": [
                 "\uE081"
             ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/skin.png",
+            "ascent": 8,
+            "chars": [
+                "\uE082"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/chat.png",
+            "ascent": 8,
+            "chars": [
+                "\uE083"
+            ]
+        },
+        {
+            "type": "bitmap",
+            "file": "bedrockflavor:icons/telemetry.png",
+            "ascent": 8,
+            "chars": [
+                "\uE084"
+            ]
         }
     ]
 }

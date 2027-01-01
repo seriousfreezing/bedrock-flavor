@@ -361,8 +361,6 @@
     "addServer.enterName": "Nome do servidor",
     "gui.chatReport.draft.title": "Editar rascunho?",
     "selectWorld.experiments.info": "Experimentos são novos recursos em potencial. Tenha cuidado, pois as coisas podem travar.",
-    "options.online": "Online",
-    "options.online.title": "Online",
     "dataPack.title": "Pacotes de dados",
     "advancement.advancementNotFound": "Conquista desconhecida: %s",
     "advancements.toast.task": "Conquista feita!",

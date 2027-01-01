@@ -83,7 +83,7 @@ tile.snow_brick_wall.name,block.minecraft.snow_brick_wall
 authentication.trialMessageTitle,mco.pdp.tryForFree
 authentication.edu.leaveGame.help,key.keyboard.help
 authentication.store.confirm.button,gui.friends.confirm_title
-authentication.toast.refreshFailed.title,options.skinCustomisation.title
+authentication.toast.refreshFailed.title,options.online.title
 eula.acceptButton,test_block.mode.accept
 book.editTitle,book.editTitle
 book.finalizeButton,book.finalizeButton
@@ -2147,7 +2147,7 @@ menu.howToPlay.caps,ui.minepedia.how_to_play
 menu.accessibility.tab.title,options.accessibility.title
 menu.accessibility.tab.tts.title,options.narrator
 menu.accessibility.tab.gameplay.title,key.categories.gameplay
-menu.account.tab.title,options.skinCustomisation.title
+menu.account.tab.title,options.online.title
 menu.account.changeName.title,mco.backup.entry.name
 menu.account.changeGamertag.buttonLabel,narration.button.state.open
 menu.account.manageAccount.buttonLabel,narration.button.state.open
@@ -2156,7 +2156,6 @@ menu.account.clearSignInData.popup.cancelLabel,dataPack.validation.back
 menu.account.signOutOfMicrosoft.popup.cancelLabel,dataPack.validation.back
 menu.account.deleteMicrosoftAccount.buttonLabel,mco.configure.world.buttons.delete
 menu.audio.tab.title,options.sounds.title
-menu.game.tab.title,options.worldOptions.title
 menu.game.tab.worldOptions.title,mco.configure.world.buttons.options
 menu.game.tab.experiments.title,selectWorld.experiments
 menu.game.tab.experiments.gameplay.title,key.categories.gameplay
@@ -2231,7 +2230,6 @@ options.controlMode.name,touchcontroller.screen.manage_control_preset.control_st
 options.showBlockSelectButton,key.pickItem
 options.showBlockSelectButton.name,key.pickItem
 options.category.audio,soundCategory.ui
-options.category.game,options.worldOptions.title
 options.category.graphics,sodium.options.pages.quality
 options.category.server,pack.source.server
 options.chat.color,options.chat.color
@@ -2307,7 +2305,6 @@ options.renderingProfile,sodium.options.pages.quality
 options.renderingProfile.fancy,options.graphics.fancy
 options.group.audio,soundCategory.ui
 options.group.feedback,menu.feedback.title
-options.group.game,options.worldOptions.title
 options.group.graphics,sodium.options.pages.quality
 options.group.graphics.experimental,selectWorld.experimental
 options.group.server,pack.source.server
@@ -2363,7 +2360,7 @@ options.particles.minimal,options.particles.minimal
 options.party.resetSettings,dataPack.validation.reset
 options.party.resetSettings.buttonLabel,bedrockskins.button.reset
 options.general,options.worldOptions.general.title
-options.account,options.skinCustomisation
+options.account,options.online
 options.reducedDebugInfo,options.reducedDebugInfo
 options.renderClouds,options.renderClouds
 options.renderDistance,options.renderDistance
