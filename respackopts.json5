@@ -2,5 +2,8 @@
     "id": "bedrockflavor",
     "version": 13,
     "capabilities": ["FileFilter"],
-    "conf": {"sky": true}
+    "conf": {
+        "sky": true,
+        "panoramaToggle": false
+    }
 }

@@ -3098,6 +3098,8 @@
     "trim_pattern.minecraft.ward": "Padrão de Protegido",
     "trim_pattern.minecraft.wayfinder": "Padrão de Explorador",
     "trim_pattern.minecraft.wild": "Padrão da Natureza",
+    "rpo.bedrockflavor.panoramaToggle": "Panorama com Visuais Vibrantes",
+    "rpo.bedrockflavor.panoramaToggle.tooltip": "Ativa panorama exclusivo do Visuais Vibrantes",
     "option.modmenu.quick_configure.true": "\uE001",
     "option.modmenu.quick_configure.false": "\uE002",
     "option.modmenu.button_update_badge.true": "\uE001",

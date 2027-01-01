@@ -2,6 +2,8 @@
     "bedrockflavor.description": "Adiciona diversos recursos da edição Bedrock.",
     "rpo.bedrockflavor.sky": "Detalhes do Céu",
     "rpo.bedrockflavor.sky.tooltip": "Mostrar efeitos de sol, lua, estrelas e atmosférico",
+    "rpo.bedrockflavor.panoramaToggle": "Panorama com Visuais Vibrantes",
+    "rpo.bedrockflavor.panoramaToggle.tooltip": "Ativa panorama exclusivo do Visuais Vibrantes",
     "modmenu.website": "Site",
     "modmenu.issues": "Issues",
     "sodium.options.open_external_page_button": "Abrir",

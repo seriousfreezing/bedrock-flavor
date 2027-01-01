@@ -1,0 +1,12 @@
+{
+    "condition": "false",
+    "fallbacks": [
+        "assets/minecraft/rpo/panoramas/deepfreeze/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/wildernessbound/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/chaoscubed/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/tinytakeover/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/mountsmayhem/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/copperage/panorama_3.png",
+        "assets/minecraft/rpo/panoramas/chaseskies/panorama_3.png"
+    ]
+}

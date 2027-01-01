@@ -1,4 +1,6 @@
 {
+    "rpo.bedrockflavor.panoramaToggle": "Panorama com Visuais Vibrantes",
+    "rpo.bedrockflavor.panoramaToggle.tooltip": "Ativa panorama exclusivo do Visuais Vibrantes",
     "mco.selectServer.popup": "§r§l§5O TEU PRÓPRIO SERVIDOR, SEMPRE ONLINE§r\n\nGere o teu servidor do Minecraft! Decide quem pode entrar e como se joga. Os membros jogam gratuitamente, mesmo quando estás offline. Fácil de configurar, gerir e aceder em qualquer dispositivo.",
     "mco.pdp.trial.title": "§r§l§5O TEU PRÓPRIO SERVIDOR, SEMPRE ONLINE§r"
 }

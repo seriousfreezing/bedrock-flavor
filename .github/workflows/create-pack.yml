@@ -74,7 +74,7 @@ jobs:
           export -f minify_json
 
           find $FILES \
-            -type f \( -name "*.json" -o -name "*.json5" -o -name "*.mcmeta" \) -print0 \
+            -type f \( -name "*.json" -o -name "*.json5" -o -name "*.mcmeta" -o -name "*.rpo" \) -print0 \
             | xargs -0 -n1 -P$(nproc) bash -c 'minify_json "$1"' _
 
       - name: Build .zip and manifest.txt for Release

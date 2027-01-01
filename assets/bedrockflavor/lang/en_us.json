@@ -875,6 +875,8 @@
     "trim_pattern.minecraft.ward": "Ward Trim",
     "trim_pattern.minecraft.wayfinder": "Wayfinder Trim",
     "trim_pattern.minecraft.wild": "Wild Trim",
+    "rpo.bedrockflavor.panoramaToggle": "Panorama with Vibrant Visuals",
+    "rpo.bedrockflavor.panoramaToggle.tooltip": "Enable a Vibrant Visuals-exclusive panorama",
     "option.modmenu.quick_configure.true": "\uE001",
     "option.modmenu.quick_configure.false": "\uE002",
     "option.modmenu.button_update_badge.true": "\uE001",

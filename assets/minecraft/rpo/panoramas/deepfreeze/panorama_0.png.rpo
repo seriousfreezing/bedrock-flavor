@@ -1,0 +1,3 @@
+{
+    "condition": "panoramaToggle & version('minecraft', '>=26.4')"
+}
