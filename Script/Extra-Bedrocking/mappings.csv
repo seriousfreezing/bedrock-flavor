@@ -164,7 +164,6 @@ options.dev_clearFlights,bedrockreloaded.clear
 options.dev_overrideDateDay,bedrockreloaded.day
 options.fov,bedrockreloaded.fov
 options.fov.description,bedrockreloaded.fov.description
-options.licenses,credits_and_attribution.button.licenses
 options.licensed_content.buttonLabel,bedrockreloaded.open
 options.font_license,bedrockreloaded.font
 options.font_license.description,bedrockreloaded.font.description
